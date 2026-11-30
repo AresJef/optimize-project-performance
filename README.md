@@ -1,5 +1,7 @@
 # Optimize Project Performance
 
+当前发行：[v2.1.1](https://github.com/AresJef/optimize-project-performance/releases/tag/v2.1.1)。三个 Skill 使用同一发行版本，可从各自 `SKILL.md` 文件头的 `metadata.version` 读取。
+
 这套工具提供三个 Codex Skill，可按任务选择入口。要交付一个经过实测的优化版本，从主入口开始：需要测量时转入测量专项，选定版本仍有已证实的退步或未达已确认目标时转入差距诊断。同一任务在入口之间切换时，沿用原项目记录、预算和复测次数。
 
 ## 选择入口
@@ -18,6 +20,6 @@
 
 把下面这句话发给 Codex：
 
-> 请用 `$skill-installer` 安装 [AresJef/optimize-project-performance](https://github.com/AresJef/optimize-project-performance) 中 `skills/` 下的三个 Skill：`optimize-project-performance`、`noise-resilient-benchmarking`、`diagnose-performance-gaps`。三个都使用同一标签或提交。
+> 请用 `$skill-installer` 安装 [AresJef/optimize-project-performance](https://github.com/AresJef/optimize-project-performance) 中 `skills/` 下的三个 Skill：`optimize-project-performance`、`noise-resilient-benchmarking`、`diagnose-performance-gaps`。三个都从标签 `v2.1.1` 安装。
 
 [MIT License](LICENSE)

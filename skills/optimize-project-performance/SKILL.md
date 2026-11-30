@@ -1,6 +1,8 @@
 ---
 name: optimize-project-performance
 description: 从项目提速需求出发，盘点支持范围、定位瓶颈、隔离试验，在同一最终版本上复验并交付。支持只分析或从已有实测版本续接，按需使用性能测量和差距诊断两个专项 Skill。
+metadata:
+  version: "2.1.1"
 ---
 
 # 项目运行性能优化
