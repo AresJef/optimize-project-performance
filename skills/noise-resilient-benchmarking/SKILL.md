@@ -2,7 +2,7 @@
 name: noise-resilient-benchmarking
 description: 制定性能测量方案、比较版本或核查已有跑分。新任务先确认每个场景的补测额度，按负载波动选择批长、校准并采集可复算的对照数据。
 metadata:
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # 性能测量总则

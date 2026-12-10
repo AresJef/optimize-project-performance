@@ -2,7 +2,7 @@
 name: diagnose-performance-gaps
 description: 诊断选定版本经实测确认的性能退步，或已经变快但仍未达到已确认目标的场景。可直接接收版本与比较表，按场景有界排查，给出值得试的方案、当前无方案的理由和未查范围。
 metadata:
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # 性能差距诊断

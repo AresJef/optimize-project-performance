@@ -1,6 +1,6 @@
 # Optimize Project Performance
 
-当前发行：[v2.2.0](https://github.com/AresJef/optimize-project-performance/releases/tag/v2.2.0)。三个 Skill 使用同一发行版本，可从各自 `SKILL.md` 文件头的 `metadata.version` 读取。
+当前发行：[v2.2.1](https://github.com/AresJef/optimize-project-performance/releases/tag/v2.2.1)。三个 Skill 使用同一发行版本，可从各自 `SKILL.md` 文件头的 `metadata.version` 读取。
 
 这套工具提供三个可按任务独立或联动调用的 AI Agent Skill。要交付一个经过实测的优化版本，从主入口开始：需要设计或复核测量时转入测量专项，选定版本仍有已证实的退步或未达已确认目标时转入差距诊断。同一任务在入口之间切换时，沿用原项目记录、预算口径与选版答复。
 
@@ -46,7 +46,7 @@ optimize-project-performance/
 
 把下面这句话发给 Codex（或其他支持 GitHub Skill 安装的宿主）：
 
-> 请用 `$skill-installer` 安装 [AresJef/optimize-project-performance](https://github.com/AresJef/optimize-project-performance) 中 `skills/` 下的三个 Skill：`optimize-project-performance`、`noise-resilient-benchmarking`、`diagnose-performance-gaps`。三个都从标签 `v2.2.0` 安装。
+> 请用 `$skill-installer` 安装 [AresJef/optimize-project-performance](https://github.com/AresJef/optimize-project-performance) 中 `skills/` 下的三个 Skill：`optimize-project-performance`、`noise-resilient-benchmarking`、`diagnose-performance-gaps`。三个都从标签 `v2.2.1` 安装。
 
 ## 适用与验证边界
 
