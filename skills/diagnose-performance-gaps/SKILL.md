@@ -1,6 +1,6 @@
 ---
 name: diagnose-performance-gaps
-description: "诊断选定版本实测确认的退步，或已变快但仍未达已确认目标的场景。直接接收版本与比较表，有界排因，给出值得试的方案、当前无方案的理由和未查范围。不用于无实测差距的整体提速规划（$optimize-project-performance）、仅设计测量协议或复核跑分（$noise-resilient-benchmarking）、普通功能排障或无实测依据的源码猜测。"
+description: "诊断选定版本的实测性能退步或实测未达已确认目标的原因（含无旧版对照或已提速）。直接接收慢项表或目标缺口，限定范围排因，给出可试方案或暂无方案的理由及未查范围。不用于无实测差距的整体提速规划（$optimize-project-performance）、仅设计测量协议或复核跑分（$noise-resilient-benchmarking）、普通功能排障或无实测依据的源码猜测。"
 metadata:
   version: "3.0.0"
 ---
