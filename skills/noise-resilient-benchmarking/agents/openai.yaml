@@ -1,4 +1,4 @@
 interface:
   display_name: "Noise-Resilient Benchmarking"
-  short_description: "在负载波动下设计可复验的测量，对照实际运行的版本并解释结果。"
-  default_prompt: "使用 $noise-resilient-benchmarking 核对这两个版本的测量条件，说明已有结果能支持什么结论。"
+  short_description: "设计性能测量方案、校准批长，在负载波动下采集对照数据或复核已有跑分与稳定性。"
+  default_prompt: "使用 $noise-resilient-benchmarking，根据我的任务设计测量方案并说明如何校准批长，或核对已有跑分的可比性、稳定性和结论依据。"
