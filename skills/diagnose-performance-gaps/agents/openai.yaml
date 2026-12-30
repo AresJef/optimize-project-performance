@@ -1,4 +1,4 @@
 interface:
   display_name: "Diagnose Performance Gaps"
-  short_description: "逐项诊断实测仍慢或未达目标的场景，判断哪些改法值得尝试。"
-  default_prompt: "使用 $diagnose-performance-gaps 分析这份慢项表，列出值得尝试的方案、停止的依据及尚未查清的范围。"
+  short_description: "直接接收实测慢项表或目标缺口，也可承接选版后的分流，在限定范围内排查原因。"
+  default_prompt: "使用 $diagnose-performance-gaps 诊断我提供的选定版本、实测慢项表或已确认目标缺口，也可续接主流程分流的记录。在原授权和余额内排查原因，给出值得试的方案、当前无方案的理由和未查范围。只分析时给出验证办法与停止条件。"
